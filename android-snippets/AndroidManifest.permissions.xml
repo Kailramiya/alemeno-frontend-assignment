@@ -1,0 +1,16 @@
+<!--
+  After running `npx @react-native-community/cli init AlemenoMarker`, paste these
+  permission declarations into:
+
+      android/app/src/main/AndroidManifest.xml
+
+  Place them ABOVE the existing <application ...> tag (still inside <manifest>).
+  Camera + storage are required by react-native-vision-camera.
+-->
+
+<uses-permission android:name="android.permission.CAMERA" />
+<uses-permission android:name="android.permission.RECORD_AUDIO" />
+
+<!-- Tells the Play Store this app meaningfully uses the camera -->
+<uses-feature android:name="android.hardware.camera" android:required="true" />
+<uses-feature android:name="android.hardware.camera.autofocus" android:required="false" />
